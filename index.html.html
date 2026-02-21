@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBOOK CREATOR PRO - Acceso por $3.99 USD</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00F2F9',
+                        secondary: '#00A57E',
+                        dark: '#050A18',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050A18; color: #e2e8f0; overflow-x: hidden; }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #00F2F9, #00A57E);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block; 
+        }
+
+        .btn-glow {
+            box-shadow: 0 0 20px rgba(0, 242, 249, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 35px rgba(0, 242, 249, 0.6);
+            transform: translateY(-2px);
+        }
+
+        .product-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(-2deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+        }
+
+        .infinite-scroll {
+            display: flex;
+            width: fit-content;
+            animation: scroll 40s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <!-- BARRA DE URGENCIA -->
+    <div class="bg-primary text-dark py-2 px-4 text-center text-[10px] md:text-xs font-bold uppercase tracking-widest leading-tight">
+        <i class="fas fa-bolt mr-2"></i> ¡OFERTA ACTIVA! TODO POR SOLO $3.99 USD <i class="fas fa-bolt ml-2"></i>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-10 pb-12 md:pt-16 md:pb-24 overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+                <div class="w-full lg:w-5/12 flex justify-center order-1 lg:order-2">
+                    <div class="relative product-float w-full max-w-[280px] md:max-w-[380px]">
+                        <img src="https://i.postimg.cc/15HGPk5y/Chat-GPT-Image-6-feb-2026-08-05-45-p-m.png" alt="Ebook Creator Pro" class="relative w-full rounded-2xl shadow-2xl">
+                    </div>
+                </div>
+
+                <div class="w-full lg:w-7/12 text-center lg:text-left order-2 lg:order-1">
+                    <h1 class="font-display text-4xl md:text-7xl font-black mb-6 leading-tight">
+                        Crea Ebooks con <br>
+                        <span class="text-gradient">Inteligencia Artificial.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-400 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Accede al método completo para generar infoproductos en minutos. 
+                    </p>
+                    <div class="mb-8">
+                        <span class="text-gray-500 line-through text-2xl mr-3">$39.99</span>
+                        <span class="text-primary text-5xl font-black">$3.99 USD</span>
+                    </div>
+                    <a href="https://pay.hotmart.com/L104323856D?off=nipo1q9b" target="_blank" class="btn-glow inline-block bg-primary text-dark font-black px-10 py-5 rounded-xl text-lg uppercase tracking-tighter text-center">
+                        ¡Obtener oferta ahora!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARRUSEL -->
+    <section class="py-12 bg-white/5 border-y border-white/10 overflow-hidden">
+        <div class="infinite-scroll gap-6 px-4">
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/2SJy28Gg/Imagen_publicitaria_del_producto_llamado_hidroponia_desde_cero_El_nombre_hidropona_desde_cer.jpg" class="rounded-xl"></div>
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/q7RcCRR5/3cf35248_b59b_4f88_898d_60643004de8b.jpg" class="rounded-xl"></div>
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/Gp52g3Qc/3d4fe202_13f9_4198_a746_a1f2522478ba.png" class="rounded-xl"></div>
+            <!-- Duplicados para scroll -->
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/2SJy28Gg/Imagen_publicitaria_del_producto_llamado_hidroponia_desde_cero_El_nombre_hidropona_desde_cer.jpg" class="rounded-xl"></div>
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/q7RcCRR5/3cf35248_b59b_4f88_898d_60643004de8b.jpg" class="rounded-xl"></div>
+            <div class="w-[250px] flex-shrink-0"><img src="https://i.postimg.cc/Gp52g3Qc/3d4fe202_13f9_4198_a746_a1f2522478ba.png" class="rounded-xl"></div>
+        </div>
+    </section>
+
+    <!-- BONOS -->
+    <section class="py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="font-display text-3xl md:text-5xl font-black mb-12 uppercase">BONOS GRATIS INCLUIDOS</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="glass p-6 rounded-[32px]">
+                    <img src="https://i.postimg.cc/fyXhm7yq/Portada_bono_1.png" class="w-full rounded-2xl mb-4">
+                    <h3 class="font-bold">Viral Reels IA</h3>
+                </div>
+                <div class="glass p-6 rounded-[32px]">
+                    <img src="https://i.postimg.cc/TwKxYv61/Portada_bono_2.png" class="w-full rounded-2xl mb-4">
+                    <h3 class="font-bold">Copy Ads GPT</h3>
+                </div>
+                <div class="glass p-6 rounded-[32px]">
+                    <img src="https://i.postimg.cc/MTnwKJSX/Portada_bono_3.png" class="w-full rounded-2xl mb-4">
+                    <h3 class="font-bold">WhatsApp Sales</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFERTA FINAL -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto glass rounded-[50px] p-10 md:p-20 text-center border-2 border-primary/20">
+                <h2 class="font-display text-5xl md:text-7xl font-black mb-6 uppercase italic">ÚLTIMOS CUPOS</h2>
+                <div class="mb-10">
+                    <span class="text-gray-500 line-through text-3xl mr-4">$39.99</span>
+                    <span class="text-primary text-7xl font-black leading-none">$3.99 USD</span>
+                </div>
+                <p class="text-gray-400 mb-12 text-xl italic font-medium">Pago único. Sin suscripciones. Acceso de por vida.</p>
+                <a href="https://pay.hotmart.com/L104323856D?off=nipo1q9b" target="_blank" class="btn-glow block w-full max-w-lg mx-auto bg-primary text-dark font-black text-2xl py-7 rounded-2xl uppercase tracking-tighter text-center">
+                    ¡COMPRAR POR $3.99 USD!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center">
+        <p class="text-gray-600 text-[10px] font-bold uppercase tracking-widest">Ebook Creator Pro &copy; 2024</p>
+    </footer>
+
+</body>
+</html>
